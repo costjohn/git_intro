@@ -1,1 +1,4 @@
-"John Costello" 
+"John Costello"
+
+costjohn@oregonstate.edu
+
